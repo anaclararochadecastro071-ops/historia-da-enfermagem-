@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>História da Enfermagem - UNINTA</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Poppins,sans-serif;background:#f4f8fc;color:#222}
+.hero{min-height:100vh;background:linear-gradient(rgba(0,51,102,.75),rgba(0,51,102,.75)),url('https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1800') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:30px}
+.hero h1{font-size:3.5rem}
+.container{max-width:1100px;margin:auto;padding:40px 20px}
+.card{background:#fff;border-radius:18px;padding:25px;margin:20px 0;box-shadow:0 8px 25px rgba(0,0,0,.08)}
+.timeline{border-left:5px solid #0d6efd;padding-left:25px}
+.item{margin:30px 0;position:relative}
+.item:before{content:'';width:16px;height:16px;background:#0d6efd;border-radius:50%;position:absolute;left:-36px;top:8px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.gallery img{width:100%;height:240px;object-fit:cover;border-radius:12px}
+h2{color:#0d6efd}
+footer{background:#003366;color:white;text-align:center;padding:25px;margin-top:40px}
+.reveal{opacity:0;transform:translateY(30px);transition:1s}
+.reveal.show{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div>
+<h1>História da Enfermagem</h1>
+<h3>Da Antiguidade à Atualidade</h3>
+<p>Trabalho Acadêmico - UNINTA</p>
+</div>
+</section>
+
+<div class="container">
+
+<div class="card reveal">
+<h2>Capa Acadêmica</h2>
+<p><strong>Centro Universitário INTA – UNINTA</strong><br>
+Curso de Enfermagem – 1º Semestre<br>
+Disciplina: História da Enfermagem<br>
+Professora: Glaucirene Siebra<br>
+Sobral – CE</p>
+
+<p><strong>Equipe:</strong><br>
+Ana Clara Rocha de Castro<br>
+José Jefferson Albuquerque Moreira<br>
+Isamara Silva Costa<br>
+Nayara Quele Cordeiro<br>
+Taiemily de Oliveira Gomes</p>
+</div>
+
+<div class="card reveal">
+<h2>Introdução</h2>
+<p>A enfermagem evoluiu de práticas empíricas de cuidado para uma profissão científica fundamental para a promoção, prevenção e recuperação da saúde.</p>
+</div>
+
+<div class="card reveal">
+<h2>Linha do Tempo Interativa</h2>
+<div class="timeline">
+<div class="item"><h3>🏺 Antiguidade</h3><p>Cuidados realizados por familiares, sacerdotes e curandeiros.</p></div>
+<div class="item"><h3>⛪ Idade Média</h3><p>Hospitais ligados a instituições religiosas.</p></div>
+<div class="item"><h3>📜 Séculos XVI–XVIII</h3><p>Transformações sociais e reorganização dos serviços de saúde.</p></div>
+<div class="item"><h3>👩 1820</h3><p>Nascimento de Florence Nightingale.</p></div>
+<div class="item"><h3>⚔ 1854–1856</h3><p>Guerra da Crimeia e modernização dos cuidados de enfermagem.</p></div>
+<div class="item"><h3>🎓 1860</h3><p>Fundação da Escola Nightingale.</p></div>
+<div class="item"><h3>🇧🇷 1923</h3><p>Criação da Escola Anna Nery.</p></div>
+<div class="item"><h3>💻 Século XXI</h3><p>Tecnologia, teleassistência e prática baseada em evidências.</p></div>
+</div>
+</div>
+
+<div class="card reveal">
+<h2>Florence Nightingale</h2>
+<p>Considerada a fundadora da enfermagem moderna, destacou-se durante a Guerra da Crimeia ao implementar medidas de higiene, ventilação e organização hospitalar que reduziram significativamente a mortalidade.</p>
+</div>
+
+<div class="card reveal">
+<h2>Galeria Histórica</h2>
+<div class="gallery">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Florence_Nightingale.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Florence_Nightingale_at_Scutari.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Ana_Neri.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/St_Thomas_Hospital.jpg">
+</div>
+</div>
+
+<div class="card reveal">
+<h2>História da Enfermagem no Brasil</h2>
+<p>Anna Nery tornou-se um dos maiores símbolos da enfermagem brasileira. A profissionalização da enfermagem consolidou-se com a criação da Escola Anna Nery em 1923, marco fundamental para a formação de enfermeiros no país.</p>
+</div>
+
+<div class="card reveal">
+<h2>Referências (ABNT)</h2>
+<p>GEOVANINI, Telma et al. História da Enfermagem. Rio de Janeiro: Revinter.</p>
+<p>NIGHTINGALE, Florence. Notes on Nursing.</p>
+<p>CONSELHO FEDERAL DE ENFERMAGEM. Raízes históricas da profissão.</p>
+<p>UNIVERSIDADE FEDERAL DO RIO DE JANEIRO. Escola de Enfermagem Anna Nery.</p>
+</div>
+
+</div>
+
+<footer>
+Trabalho Acadêmico • Curso de Enfermagem • UNINTA
+</footer>
+
+<script>
+const obs=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show');});
+});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
